@@ -15,4 +15,7 @@
 
 >i'm 15 years old 😅💀
 
+
+-no ideas, no projects, nothing interesting, no life, no hope-
+
 ###
